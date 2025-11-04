@@ -1,0 +1,7 @@
+{
+    "model": "RandomForestRegressor",
+    "rows": 126,
+    "features": 1591,
+    "MSE": 128.4340118898453,
+    "R2": 0.9544569092585461
+}

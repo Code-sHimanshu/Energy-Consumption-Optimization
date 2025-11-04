@@ -1,0 +1,27 @@
+{
+    "Panther_parking_Lorriane": {
+        "R2": 1.0,
+        "MAE": 0.0,
+        "MSE": 0.0
+    },
+    "Panther_lodging_Cora": {
+        "R2": 0.0,
+        "MAE": 0.0016339664794111424,
+        "MSE": 1.3081557354436904e-05
+    },
+    "Panther_office_Hannah": {
+        "R2": 1.0,
+        "MAE": 0.0,
+        "MSE": 0.0
+    },
+    "Panther_lodging_Hattie": {
+        "R2": 1.0,
+        "MAE": 0.0,
+        "MSE": 0.0
+    },
+    "Panther_education_Teofila": {
+        "R2": 1.0,
+        "MAE": 0.0,
+        "MSE": 0.0
+    }
+}

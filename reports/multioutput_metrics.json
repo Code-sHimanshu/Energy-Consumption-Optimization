@@ -1,0 +1,32 @@
+{
+    "Panther_parking_Lorriane": {
+        "MAE": 0.0,
+        "MSE": 0.0,
+        "R2": 1.0
+    },
+    "Panther_lodging_Cora": {
+        "MAE": 0.0016339664794111654,
+        "MSE": 1.3081557354437067e-05,
+        "R2": 0.0
+    },
+    "Panther_office_Hannah": {
+        "MAE": 0.0,
+        "MSE": 0.0,
+        "R2": 1.0
+    },
+    "Panther_lodging_Hattie": {
+        "MAE": 0.0,
+        "MSE": 0.0,
+        "R2": 1.0
+    },
+    "Panther_education_Teofila": {
+        "MAE": 0.0,
+        "MSE": 0.0,
+        "R2": 1.0
+    },
+    "average": {
+        "MAE": 0.0003267932958822331,
+        "MSE": 2.6163114708874133e-06,
+        "R2": 0.8
+    }
+}
